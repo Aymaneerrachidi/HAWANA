@@ -17020,5 +17020,971 @@
       "category": true,
       "image": true
     }
+  },
+  {
+    "id": "elko-boxer-long-leg",
+    "brand": "ELKO",
+    "category": "homme",
+    "categoryName": "Homme / ELKO",
+    "name": {
+      "fr": "Boxer long",
+      "ar": "بوكسر طويل",
+      "en": "Long Leg Boxer"
+    },
+    "short": {
+      "fr": "Boxer long en coton, maintien souple et coupe nette.",
+      "ar": "بوكسر طويل من القطن، بثبات مريح وقصّة أنيقة.",
+      "en": "Long leg cotton boxer with a clean, steady fit."
+    },
+    "description": {
+      "fr": "Boxer long en coton, maintien souple et coupe nette.",
+      "ar": "بوكسر طويل من القطن، بثبات مريح وقصّة أنيقة.",
+      "en": "Long leg cotton boxer with a clean, steady fit."
+    },
+    "regularPrice": null,
+    "price": 85,
+    "stock": 420,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "id": "blanc",
+        "label": {
+          "fr": "Blanc",
+          "ar": "أبيض",
+          "en": "White"
+        },
+        "hex": "#f5f5f0",
+        "image": "/assets/elko-generated/boxer-long-leg-blanc.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 250
+      },
+      {
+        "id": "noir",
+        "label": {
+          "fr": "Noir",
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "hex": "#1d1d1c",
+        "image": "/assets/elko-generated/boxer-long-leg-noir.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 170
+      }
+    ],
+    "purchasable": true,
+    "imageStatus": "generated",
+    "sourcePage": null,
+    "variantCount": 12,
+    "missing": {
+      "price": false,
+      "category": false,
+      "image": false
+    }
+  },
+  {
+    "id": "elko-boxer-brief",
+    "brand": "ELKO",
+    "category": "homme",
+    "categoryName": "Homme / ELKO",
+    "name": {
+      "fr": "Boxer classique",
+      "ar": "بوكسر كلاسيكي",
+      "en": "Boxer Brief"
+    },
+    "short": {
+      "fr": "Boxer classique, coupe ajustée et confort quotidien.",
+      "ar": "بوكسر كلاسيكي بقصّة محكمة وراحة يومية.",
+      "en": "Classic boxer brief with an everyday, close fit."
+    },
+    "description": {
+      "fr": "Boxer classique, coupe ajustée et confort quotidien.",
+      "ar": "بوكسر كلاسيكي بقصّة محكمة وراحة يومية.",
+      "en": "Classic boxer brief with an everyday, close fit."
+    },
+    "regularPrice": null,
+    "price": 85,
+    "stock": 536,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "id": "blanc",
+        "label": {
+          "fr": "Blanc",
+          "ar": "أبيض",
+          "en": "White"
+        },
+        "hex": "#f5f5f0",
+        "image": "/assets/elko-generated/boxer-brief-blanc.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 315
+      },
+      {
+        "id": "noir",
+        "label": {
+          "fr": "Noir",
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "hex": "#1d1d1c",
+        "image": "/assets/elko-generated/boxer-brief-noir.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 221
+      }
+    ],
+    "purchasable": true,
+    "imageStatus": "generated",
+    "sourcePage": null,
+    "variantCount": 12,
+    "missing": {
+      "price": false,
+      "category": false,
+      "image": false
+    }
+  },
+  {
+    "id": "elko-boxer-brief-100-cotton",
+    "brand": "ELKO",
+    "category": "homme",
+    "categoryName": "Homme / ELKO",
+    "name": {
+      "fr": "Boxer 100 % coton",
+      "ar": "بوكسر قطن 100٪",
+      "en": "100% Cotton Boxer Brief"
+    },
+    "short": {
+      "fr": "Boxer 100 % coton, respirant et doux au porter.",
+      "ar": "بوكسر قطن 100٪، يسمح بالتهوية وناعم على البشرة.",
+      "en": "Breathable 100% cotton boxer brief, soft to wear."
+    },
+    "description": {
+      "fr": "Boxer 100 % coton, respirant et doux au porter.",
+      "ar": "بوكسر قطن 100٪، يسمح بالتهوية وناعم على البشرة.",
+      "en": "Breathable 100% cotton boxer brief, soft to wear."
+    },
+    "regularPrice": null,
+    "price": 85,
+    "stock": 729,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "id": "blanc",
+        "label": {
+          "fr": "Blanc",
+          "ar": "أبيض",
+          "en": "White"
+        },
+        "hex": "#f5f5f0",
+        "image": "/assets/elko-generated/boxer-brief-100-cotton-blanc.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 438
+      },
+      {
+        "id": "noir",
+        "label": {
+          "fr": "Noir",
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "hex": "#1d1d1c",
+        "image": "/assets/elko-generated/boxer-brief-100-cotton-noir.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 291
+      }
+    ],
+    "purchasable": true,
+    "imageStatus": "generated",
+    "sourcePage": null,
+    "variantCount": 12,
+    "missing": {
+      "price": false,
+      "category": false,
+      "image": false
+    }
+  },
+  {
+    "id": "elko-boxer-short-100-cotton",
+    "brand": "ELKO",
+    "category": "homme",
+    "categoryName": "Homme / ELKO",
+    "name": {
+      "fr": "Boxer court 100 % coton",
+      "ar": "بوكسر قصير قطن 100٪",
+      "en": "100% Cotton Short Boxer"
+    },
+    "short": {
+      "fr": "Boxer court en coton, léger et facile à porter.",
+      "ar": "بوكسر قصير من القطن، خفيف وسهل الارتداء.",
+      "en": "Short cotton boxer, light and easy to wear."
+    },
+    "description": {
+      "fr": "Boxer court en coton, léger et facile à porter.",
+      "ar": "بوكسر قصير من القطن، خفيف وسهل الارتداء.",
+      "en": "Short cotton boxer, light and easy to wear."
+    },
+    "regularPrice": null,
+    "price": 85,
+    "stock": 937,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "id": "blanc",
+        "label": {
+          "fr": "Blanc",
+          "ar": "أبيض",
+          "en": "White"
+        },
+        "hex": "#f5f5f0",
+        "image": "/assets/elko-generated/boxer-short-100-cotton-blanc.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 466
+      },
+      {
+        "id": "noir",
+        "label": {
+          "fr": "Noir",
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "hex": "#1d1d1c",
+        "image": "/assets/elko-generated/boxer-short-100-cotton-noir.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 471
+      }
+    ],
+    "purchasable": true,
+    "imageStatus": "generated",
+    "sourcePage": null,
+    "variantCount": 12,
+    "missing": {
+      "price": false,
+      "category": false,
+      "image": false
+    }
+  },
+  {
+    "id": "elko-men-s-slip-100-cotton",
+    "brand": "ELKO",
+    "category": "homme",
+    "categoryName": "Homme / ELKO",
+    "name": {
+      "fr": "Slip homme 100 % coton",
+      "ar": "سليب رجالي قطن 100٪",
+      "en": "100% Cotton Men's Brief"
+    },
+    "short": {
+      "fr": "Slip homme en coton, l'essentiel du quotidien.",
+      "ar": "سليب رجالي من القطن، أساسي ليومك.",
+      "en": "Cotton men's brief, the everyday essential."
+    },
+    "description": {
+      "fr": "Slip homme en coton, l'essentiel du quotidien.",
+      "ar": "سليب رجالي من القطن، أساسي ليومك.",
+      "en": "Cotton men's brief, the everyday essential."
+    },
+    "regularPrice": null,
+    "price": 55,
+    "stock": 1111,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "id": "blanc",
+        "label": {
+          "fr": "Blanc",
+          "ar": "أبيض",
+          "en": "White"
+        },
+        "hex": "#f5f5f0",
+        "image": "/assets/elko-generated/men-s-slip-100-cotton-blanc.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 562
+      },
+      {
+        "id": "noir",
+        "label": {
+          "fr": "Noir",
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "hex": "#1d1d1c",
+        "image": "/assets/elko-generated/men-s-slip-100-cotton-noir.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 549
+      }
+    ],
+    "purchasable": true,
+    "imageStatus": "generated",
+    "sourcePage": null,
+    "variantCount": 12,
+    "missing": {
+      "price": false,
+      "category": false,
+      "image": false
+    }
+  },
+  {
+    "id": "elko-100-cotton-crew-neck-short-sleeve",
+    "brand": "ELKO",
+    "category": "homme",
+    "categoryName": "Homme / ELKO",
+    "name": {
+      "fr": "T-shirt col rond 100 % coton",
+      "ar": "تي شيرت برقبة دائرية قطن 100٪",
+      "en": "100% Cotton Crew Neck Tee"
+    },
+    "short": {
+      "fr": "T-shirt col rond en coton, coupe droite et tenue nette.",
+      "ar": "تي شيرت برقبة دائرية من القطن، بقصّة مستقيمة وثبات أنيق.",
+      "en": "Cotton crew neck tee with a straight, tidy cut."
+    },
+    "description": {
+      "fr": "T-shirt col rond en coton, coupe droite et tenue nette.",
+      "ar": "تي شيرت برقبة دائرية من القطن، بقصّة مستقيمة وثبات أنيق.",
+      "en": "Cotton crew neck tee with a straight, tidy cut."
+    },
+    "regularPrice": null,
+    "price": 80,
+    "stock": 777,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "id": "blanc",
+        "label": {
+          "fr": "Blanc",
+          "ar": "أبيض",
+          "en": "White"
+        },
+        "hex": "#f5f5f0",
+        "image": "/assets/elko-generated/100-cotton-crew-neck-short-sleeve-blanc.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 266
+      },
+      {
+        "id": "noir",
+        "label": {
+          "fr": "Noir",
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "hex": "#1d1d1c",
+        "image": "/assets/elko-generated/100-cotton-crew-neck-short-sleeve-noir.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 511
+      }
+    ],
+    "purchasable": true,
+    "imageStatus": "generated",
+    "sourcePage": null,
+    "variantCount": 12,
+    "missing": {
+      "price": false,
+      "category": false,
+      "image": false
+    }
+  },
+  {
+    "id": "elko-100-cotton-v-neck-short-sleeve",
+    "brand": "ELKO",
+    "category": "homme",
+    "categoryName": "Homme / ELKO",
+    "name": {
+      "fr": "T-shirt col V 100 % coton",
+      "ar": "تي شيرت برقبة V قطن 100٪",
+      "en": "100% Cotton V-Neck Tee"
+    },
+    "short": {
+      "fr": "T-shirt col V en coton, se porte seul ou en couche.",
+      "ar": "تي شيرت برقبة V من القطن، يُلبس وحده أو كطبقة داخلية.",
+      "en": "Cotton V-neck tee, worn alone or layered."
+    },
+    "description": {
+      "fr": "T-shirt col V en coton, se porte seul ou en couche.",
+      "ar": "تي شيرت برقبة V من القطن، يُلبس وحده أو كطبقة داخلية.",
+      "en": "Cotton V-neck tee, worn alone or layered."
+    },
+    "regularPrice": null,
+    "price": 80,
+    "stock": 809,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "id": "blanc",
+        "label": {
+          "fr": "Blanc",
+          "ar": "أبيض",
+          "en": "White"
+        },
+        "hex": "#f5f5f0",
+        "image": "/assets/elko-generated/100-cotton-v-neck-short-sleeve-blanc.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 268
+      },
+      {
+        "id": "noir",
+        "label": {
+          "fr": "Noir",
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "hex": "#1d1d1c",
+        "image": "/assets/elko-generated/100-cotton-v-neck-short-sleeve-noir.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 541
+      }
+    ],
+    "purchasable": true,
+    "imageStatus": "generated",
+    "sourcePage": null,
+    "variantCount": 12,
+    "missing": {
+      "price": false,
+      "category": false,
+      "image": false
+    }
+  },
+  {
+    "id": "elko-100-cotton-no-sleeve-v-neck",
+    "brand": "ELKO",
+    "category": "homme",
+    "categoryName": "Homme / ELKO",
+    "name": {
+      "fr": "Débardeur col V 100 % coton",
+      "ar": "قميص داخلي برقبة V قطن 100٪",
+      "en": "100% Cotton V-Neck Tank"
+    },
+    "short": {
+      "fr": "Débardeur col V en coton, discret sous la chemise.",
+      "ar": "قميص داخلي برقبة V من القطن، غير ظاهر تحت القميص.",
+      "en": "Cotton V-neck tank that stays invisible under a shirt."
+    },
+    "description": {
+      "fr": "Débardeur col V en coton, discret sous la chemise.",
+      "ar": "قميص داخلي برقبة V من القطن، غير ظاهر تحت القميص.",
+      "en": "Cotton V-neck tank that stays invisible under a shirt."
+    },
+    "regularPrice": null,
+    "price": 75,
+    "stock": 792,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "id": "blanc",
+        "label": {
+          "fr": "Blanc",
+          "ar": "أبيض",
+          "en": "White"
+        },
+        "hex": "#f5f5f0",
+        "image": "/assets/elko-generated/100-cotton-no-sleeve-v-neck-blanc.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 361
+      },
+      {
+        "id": "noir",
+        "label": {
+          "fr": "Noir",
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "hex": "#1d1d1c",
+        "image": "/assets/elko-generated/100-cotton-no-sleeve-v-neck-noir.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 431
+      }
+    ],
+    "purchasable": true,
+    "imageStatus": "generated",
+    "sourcePage": null,
+    "variantCount": 12,
+    "missing": {
+      "price": false,
+      "category": false,
+      "image": false
+    }
+  },
+  {
+    "id": "elko-100-cotton-tank-top",
+    "brand": "ELKO",
+    "category": "homme",
+    "categoryName": "Homme / ELKO",
+    "name": {
+      "fr": "Débardeur 100 % coton",
+      "ar": "قميص داخلي قطن 100٪",
+      "en": "100% Cotton Tank Top"
+    },
+    "short": {
+      "fr": "Débardeur en coton, la base sous toutes les tenues.",
+      "ar": "قميص داخلي من القطن، أساس لكل إطلالة.",
+      "en": "Cotton tank top, the base layer under everything."
+    },
+    "description": {
+      "fr": "Débardeur en coton, la base sous toutes les tenues.",
+      "ar": "قميص داخلي من القطن، أساس لكل إطلالة.",
+      "en": "Cotton tank top, the base layer under everything."
+    },
+    "regularPrice": null,
+    "price": 75,
+    "stock": 126,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "id": "blanc",
+        "label": {
+          "fr": "Blanc",
+          "ar": "أبيض",
+          "en": "White"
+        },
+        "hex": "#f5f5f0",
+        "image": "/assets/elko-generated/100-cotton-tank-top-blanc.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 18
+      },
+      {
+        "id": "noir",
+        "label": {
+          "fr": "Noir",
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "hex": "#1d1d1c",
+        "image": "/assets/elko-generated/100-cotton-tank-top-noir.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 108
+      }
+    ],
+    "purchasable": true,
+    "imageStatus": "generated",
+    "sourcePage": null,
+    "variantCount": 7,
+    "missing": {
+      "price": false,
+      "category": false,
+      "image": false
+    }
+  },
+  {
+    "id": "elko-women-s-slip",
+    "brand": "ELKO",
+    "category": "femme",
+    "categoryName": "Femme / ELKO",
+    "name": {
+      "fr": "Slip femme",
+      "ar": "سليب نسائي",
+      "en": "Women's Brief"
+    },
+    "short": {
+      "fr": "Slip femme en coton, coupe nette et confort durable.",
+      "ar": "سليب نسائي من القطن، بقصّة أنيقة وراحة تدوم.",
+      "en": "Cotton women's brief with a clean cut and lasting comfort."
+    },
+    "description": {
+      "fr": "Slip femme en coton, coupe nette et confort durable.",
+      "ar": "سليب نسائي من القطن، بقصّة أنيقة وراحة تدوم.",
+      "en": "Cotton women's brief with a clean cut and lasting comfort."
+    },
+    "regularPrice": null,
+    "price": 45,
+    "stock": 2643,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "id": "blanc",
+        "label": {
+          "fr": "Blanc",
+          "ar": "أبيض",
+          "en": "White"
+        },
+        "hex": "#f5f5f0",
+        "image": "/assets/elko-generated/women-s-slip-blanc.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 1247
+      },
+      {
+        "id": "noir",
+        "label": {
+          "fr": "Noir",
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "hex": "#1d1d1c",
+        "image": "/assets/elko-generated/women-s-slip-noir.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 1396
+      }
+    ],
+    "purchasable": true,
+    "imageStatus": "generated",
+    "sourcePage": null,
+    "variantCount": 12,
+    "missing": {
+      "price": false,
+      "category": false,
+      "image": false
+    }
+  },
+  {
+    "id": "elko-long-sleeves",
+    "brand": "ELKO",
+    "category": "femme",
+    "categoryName": "Femme / ELKO",
+    "name": {
+      "fr": "Haut manches longues",
+      "ar": "توب بأكمام طويلة",
+      "en": "Long Sleeve Top"
+    },
+    "short": {
+      "fr": "Haut à manches longues, chaud et près du corps.",
+      "ar": "توب بأكمام طويلة، دافئ وملتصق بالجسم.",
+      "en": "Long sleeve top, warm and close to the body."
+    },
+    "description": {
+      "fr": "Haut à manches longues, chaud et près du corps.",
+      "ar": "توب بأكمام طويلة، دافئ وملتصق بالجسم.",
+      "en": "Long sleeve top, warm and close to the body."
+    },
+    "regularPrice": null,
+    "price": 129,
+    "stock": 775,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "id": "blanc",
+        "label": {
+          "fr": "Blanc",
+          "ar": "أبيض",
+          "en": "White"
+        },
+        "hex": "#f5f5f0",
+        "image": "/assets/elko-generated/long-sleeves-blanc.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 362
+      },
+      {
+        "id": "noir",
+        "label": {
+          "fr": "Noir",
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "hex": "#1d1d1c",
+        "image": "/assets/elko-generated/long-sleeves-noir.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 413
+      }
+    ],
+    "purchasable": true,
+    "imageStatus": "generated",
+    "sourcePage": null,
+    "variantCount": 12,
+    "missing": {
+      "price": false,
+      "category": false,
+      "image": false
+    }
+  },
+  {
+    "id": "elko-short-sleeves",
+    "brand": "ELKO",
+    "category": "femme",
+    "categoryName": "Femme / ELKO",
+    "name": {
+      "fr": "Haut manches courtes",
+      "ar": "توب بأكمام قصيرة",
+      "en": "Short Sleeve Top"
+    },
+    "short": {
+      "fr": "Haut à manches courtes, souple et facile à superposer.",
+      "ar": "توب بأكمام قصيرة، مرن وسهل التنسيق كطبقة.",
+      "en": "Short sleeve top, supple and easy to layer."
+    },
+    "description": {
+      "fr": "Haut à manches courtes, souple et facile à superposer.",
+      "ar": "توب بأكمام قصيرة، مرن وسهل التنسيق كطبقة.",
+      "en": "Short sleeve top, supple and easy to layer."
+    },
+    "regularPrice": null,
+    "price": 99,
+    "stock": 950,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "id": "blanc",
+        "label": {
+          "fr": "Blanc",
+          "ar": "أبيض",
+          "en": "White"
+        },
+        "hex": "#f5f5f0",
+        "image": "/assets/elko-generated/short-sleeves-blanc.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 427
+      },
+      {
+        "id": "noir",
+        "label": {
+          "fr": "Noir",
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "hex": "#1d1d1c",
+        "image": "/assets/elko-generated/short-sleeves-noir.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 523
+      }
+    ],
+    "purchasable": true,
+    "imageStatus": "generated",
+    "sourcePage": null,
+    "variantCount": 12,
+    "missing": {
+      "price": false,
+      "category": false,
+      "image": false
+    }
+  },
+  {
+    "id": "elko-bretelles-wide-band",
+    "brand": "ELKO",
+    "category": "femme",
+    "categoryName": "Femme / ELKO",
+    "name": {
+      "fr": "Top bretelles larges",
+      "ar": "توب بحمالات عريضة",
+      "en": "Wide Band Strap Top"
+    },
+    "short": {
+      "fr": "Top à bretelles larges, maintien confortable au quotidien.",
+      "ar": "توب بحمالات عريضة، بثبات مريح طوال اليوم.",
+      "en": "Wide band strap top with comfortable everyday support."
+    },
+    "description": {
+      "fr": "Top à bretelles larges, maintien confortable au quotidien.",
+      "ar": "توب بحمالات عريضة، بثبات مريح طوال اليوم.",
+      "en": "Wide band strap top with comfortable everyday support."
+    },
+    "regularPrice": null,
+    "price": 90,
+    "stock": 953,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "id": "blanc",
+        "label": {
+          "fr": "Blanc",
+          "ar": "أبيض",
+          "en": "White"
+        },
+        "hex": "#f5f5f0",
+        "image": "/assets/elko-generated/bretelles-wide-band-blanc.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 440
+      },
+      {
+        "id": "noir",
+        "label": {
+          "fr": "Noir",
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "hex": "#1d1d1c",
+        "image": "/assets/elko-generated/bretelles-wide-band-noir.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 513
+      }
+    ],
+    "purchasable": true,
+    "imageStatus": "generated",
+    "sourcePage": null,
+    "variantCount": 12,
+    "missing": {
+      "price": false,
+      "category": false,
+      "image": false
+    }
+  },
+  {
+    "id": "elko-top-bretelles",
+    "brand": "ELKO",
+    "category": "femme",
+    "categoryName": "Femme / ELKO",
+    "name": {
+      "fr": "Top à bretelles",
+      "ar": "توب بحمالات",
+      "en": "Strap Top"
+    },
+    "short": {
+      "fr": "Top à bretelles fines, discret sous les vêtements.",
+      "ar": "توب بحمالات رفيعة، غير ظاهر تحت الملابس.",
+      "en": "Thin strap top that stays discreet under clothes."
+    },
+    "description": {
+      "fr": "Top à bretelles fines, discret sous les vêtements.",
+      "ar": "توب بحمالات رفيعة، غير ظاهر تحت الملابس.",
+      "en": "Thin strap top that stays discreet under clothes."
+    },
+    "regularPrice": null,
+    "price": 90,
+    "stock": 883,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "id": "blanc",
+        "label": {
+          "fr": "Blanc",
+          "ar": "أبيض",
+          "en": "White"
+        },
+        "hex": "#f5f5f0",
+        "image": "/assets/elko-generated/top-bretelles-blanc.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 403
+      },
+      {
+        "id": "noir",
+        "label": {
+          "fr": "Noir",
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "hex": "#1d1d1c",
+        "image": "/assets/elko-generated/top-bretelles-noir.webp",
+        "imageKind": "generated",
+        "lifestyleImage": null,
+        "stock": 480
+      }
+    ],
+    "purchasable": true,
+    "imageStatus": "generated",
+    "sourcePage": null,
+    "variantCount": 12,
+    "missing": {
+      "price": false,
+      "category": false,
+      "image": false
+    }
   }
 ]

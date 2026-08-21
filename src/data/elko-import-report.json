@@ -1,0 +1,65 @@
+{
+  "source": "Les articles disponibles ELKO depot 17-08-2026.xlsx",
+  "products": 14,
+  "variants": 163,
+  "units": 12441,
+  "generatedImages": 28,
+  "notes": [
+    {
+      "sheet": "MEN",
+      "product": "100% Cotton Crew Neck Short Sleeve",
+      "color": "white",
+      "issue": "photo source basse resolution",
+      "source": "124x179",
+      "media": "image3.jpeg"
+    },
+    {
+      "sheet": "MEN",
+      "product": "100% Cotton Crew Neck Short Sleeve",
+      "color": "black",
+      "issue": "photo source basse resolution",
+      "source": "124x179",
+      "media": "image4.jpeg"
+    },
+    {
+      "sheet": "MEN",
+      "product": "100% Cotton V Neck Short Sleeve",
+      "color": "white",
+      "issue": "photo source basse resolution",
+      "source": "145x179",
+      "media": "image5.jpeg"
+    },
+    {
+      "sheet": "MEN",
+      "product": "100% Cotton V Neck Short Sleeve",
+      "color": "black",
+      "issue": "photo source basse resolution",
+      "source": "135x180",
+      "media": "image6.jpeg"
+    },
+    {
+      "sheet": "MEN",
+      "product": "100% Cotton No Sleeve V-Neck",
+      "color": "black",
+      "issue": "photo source basse resolution",
+      "source": "180x180",
+      "media": "image8.jpeg"
+    },
+    {
+      "sheet": "WOMEN",
+      "product": "Long Sleeves",
+      "color": "black",
+      "issue": "photo source basse resolution",
+      "source": "150x216",
+      "media": "image23.jpeg"
+    },
+    {
+      "sheet": "WOMEN",
+      "product": "Bretelles Wide Band",
+      "color": "white",
+      "issue": "photo source basse resolution",
+      "source": "180x180",
+      "media": "image26.jpeg"
+    }
+  ]
+}
